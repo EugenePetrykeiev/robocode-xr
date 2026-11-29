@@ -1,0 +1,9 @@
+{
+  "name": "robocode-xr-teacher",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "cd .. && docker compose up --build --wait",
+    "check": "node --check dist/app.js && node --check dist/i18n.js && node --check dist/notifications.js && node tests/localization.test.mjs"
+  }
+}

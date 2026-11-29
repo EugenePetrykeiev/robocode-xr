@@ -280,7 +280,7 @@ function renderStorageNotice() {
   notice.innerHTML = ui`<div><h2 id="storage-notice-title">Cookies і кеш</h2>
     <p>Кабінет використовує cookie для входу та сховище браузера для роботи. За вашим вибором він може запам’ятати мову й тему. Рекламних і аналітичних cookies немає.</p></div>
     <div class="storage-actions">
-      
+
       ${storageChoiceActions()}
     </div>`;
 }

@@ -1,0 +1,184 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="824" height="1180" viewBox="0 0 824 1180" role="img" aria-labelledby="title">
+<title id="title">RobocodeXR · Перемикач мови</title>
+<rect x="0" y="0" width="824" height="1180" rx="0" fill="#EDF1F1" stroke="none"/>
+<text x="28" y="43" fill="#122C32" font-family="Manrope, Arial, sans-serif" font-size="25" font-weight="800" text-anchor="start">Перемикач мови</text>
+<text x="28" y="70" fill="#66777B" font-family="Manrope, Arial, sans-serif" font-size="14" font-weight="700" text-anchor="start">RobocodeXR · Sites v8</text>
+<text x="28" y="105" fill="#122C32" font-family="Manrope, Arial, sans-serif" font-size="16" font-weight="800" text-anchor="start">Вхід</text>
+<text x="426" y="105" fill="#122C32" font-family="Manrope, Arial, sans-serif" font-size="16" font-weight="800" text-anchor="start">Кабінет</text>
+<g id="login-light-closed" transform="translate(28 120)">
+<rect x="0.5" y="0.5" width="369" height="198" rx="17" fill="#F5F7F7" stroke="#DDE5E5"/>
+<text x="16" y="25" fill="#66777B" font-family="Manrope, Arial, sans-serif" font-size="12" font-weight="700" text-anchor="start">Закритий стан</text>
+<text x="16" y="69" fill="#122C32" font-family="Manrope, Arial, sans-serif" font-size="15" font-weight="800" text-anchor="start">RobocodeXR</text>
+<path d="M0 99h370" stroke="#DDE5E5"/>
+<rect x="136.5" y="42.5" width="148" height="43" rx="13" fill="#FFFFFF" stroke="#DDE5E5"/>
+<g transform="translate(147 55) scale(0.75)" fill="none" stroke="#1646FE" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></g>
+<text x="172" y="69" fill="#122C32" font-family="Manrope, Arial, sans-serif" font-size="14" font-weight="700" text-anchor="start">Deutsch</text>
+<g transform="translate(259 57) scale(0.5833333333333334)" fill="none" stroke="#66777B" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></g>
+<rect x="293.5" y="42.5" width="43" height="43" rx="13" fill="#FFFFFF" stroke="#DDE5E5"/>
+<g transform="translate(306 55) scale(0.75)" fill="none" stroke="#122C32" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M21 13a9 9 0 1 1-10-10 8 8 0 0 0 10 10Z"/></g>
+<text x="362" y="25" fill="#66777B" font-family="Manrope, Arial, sans-serif" font-size="12" font-weight="700" text-anchor="end">Світла тема</text>
+</g>
+<g id="portal-light-closed" transform="translate(426 120)">
+<rect x="0.5" y="0.5" width="369" height="198" rx="17" fill="#F5F7F7" stroke="#DDE5E5"/>
+<text x="16" y="25" fill="#66777B" font-family="Manrope, Arial, sans-serif" font-size="12" font-weight="700" text-anchor="start">Закритий стан</text>
+<text x="16" y="69" fill="#122C32" font-family="Manrope, Arial, sans-serif" font-size="15" font-weight="800" text-anchor="start">Дашборд</text>
+<path d="M0 99h370" stroke="#DDE5E5"/>
+<rect x="86" y="42.5" width="43" height="43" rx="13" fill="#FFFFFF" stroke="#DDE5E5"/>
+<g transform="translate(99 55) scale(0.7083333333333334)" fill="none" stroke="#122C32" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9M10 21h4"/></g>
+<rect x="136.5" y="42.5" width="148" height="43" rx="13" fill="#FFFFFF" stroke="#DDE5E5"/>
+<g transform="translate(147 55) scale(0.75)" fill="none" stroke="#1646FE" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></g>
+<text x="172" y="69" fill="#122C32" font-family="Manrope, Arial, sans-serif" font-size="14" font-weight="700" text-anchor="start">Deutsch</text>
+<g transform="translate(259 57) scale(0.5833333333333334)" fill="none" stroke="#66777B" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></g>
+<rect x="293.5" y="42.5" width="43" height="43" rx="13" fill="#FFFFFF" stroke="#DDE5E5"/>
+<g transform="translate(306 55) scale(0.75)" fill="none" stroke="#122C32" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M21 13a9 9 0 1 1-10-10 8 8 0 0 0 10 10Z"/></g>
+<text x="362" y="25" fill="#66777B" font-family="Manrope, Arial, sans-serif" font-size="12" font-weight="700" text-anchor="end">Світла тема</text>
+</g>
+<g id="login-light-open" transform="translate(28 329)">
+<rect x="0.5" y="0.5" width="369" height="294" rx="17" fill="#F5F7F7" stroke="#DDE5E5"/>
+<text x="16" y="25" fill="#66777B" font-family="Manrope, Arial, sans-serif" font-size="12" font-weight="700" text-anchor="start">Відкритий стан</text>
+<text x="16" y="69" fill="#122C32" font-family="Manrope, Arial, sans-serif" font-size="15" font-weight="800" text-anchor="start">RobocodeXR</text>
+<path d="M0 99h370" stroke="#DDE5E5"/>
+<rect x="136.5" y="42.5" width="148" height="43" rx="13" fill="#EDF1FF" stroke="#1646FE"/>
+<g transform="translate(147 55) scale(0.75)" fill="none" stroke="#1646FE" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></g>
+<text x="172" y="69" fill="#122C32" font-family="Manrope, Arial, sans-serif" font-size="14" font-weight="700" text-anchor="start">Deutsch</text>
+<g transform="translate(259 57) scale(0.5833333333333334)" fill="none" stroke="#66777B" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m6 15 6-6 6 6"/></g>
+<rect x="293.5" y="42.5" width="43" height="43" rx="13" fill="#FFFFFF" stroke="#DDE5E5"/>
+<g transform="translate(306 55) scale(0.75)" fill="none" stroke="#122C32" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M21 13a9 9 0 1 1-10-10 8 8 0 0 0 10 10Z"/></g>
+<rect x="95" y="97" width="190" height="188" rx="15" fill="#071B34" opacity="0.13"/>
+<rect x="95.5" y="94.5" width="189" height="187" rx="15" fill="#FFFFFF" stroke="#DDE5E5"/>
+<rect x="109.5" y="109.5" width="31" height="24" rx="7" fill="#FFFFFF" stroke="#DDE5E5"/>
+<text x="125" y="126.5" fill="#66777B" font-family="Manrope, Arial, sans-serif" font-size="12" font-weight="800" text-anchor="middle">UA</text>
+<text x="150" y="127" fill="#122C32" font-family="Manrope, Arial, sans-serif" font-size="14" font-weight="700">Українська</text>
+<rect x="109.5" y="153.5" width="31" height="24" rx="7" fill="#FFFFFF" stroke="#DDE5E5"/>
+<text x="125" y="170.5" fill="#66777B" font-family="Manrope, Arial, sans-serif" font-size="12" font-weight="800" text-anchor="middle">EN</text>
+<text x="150" y="171" fill="#122C32" font-family="Manrope, Arial, sans-serif" font-size="14" font-weight="700">English</text>
+<rect x="101" y="188" width="178" height="44" rx="10" fill="#EDF1FF"/>
+<rect x="109.5" y="197.5" width="31" height="24" rx="7" fill="#FFFFFF" stroke="#DDE5E5"/>
+<text x="125" y="214.5" fill="#1646FE" font-family="Manrope, Arial, sans-serif" font-size="12" font-weight="800" text-anchor="middle">DE</text>
+<text x="150" y="215" fill="#122C32" font-family="Manrope, Arial, sans-serif" font-size="14" font-weight="700">Deutsch</text>
+<g transform="translate(254 201) scale(0.7083333333)" fill="none" stroke="#1646FE" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 4 4L19 6"/></g>
+<rect x="109.5" y="241.5" width="31" height="24" rx="7" fill="#FFFFFF" stroke="#DDE5E5"/>
+<text x="125" y="258.5" fill="#66777B" font-family="Manrope, Arial, sans-serif" font-size="12" font-weight="800" text-anchor="middle">ES</text>
+<text x="150" y="259" fill="#122C32" font-family="Manrope, Arial, sans-serif" font-size="14" font-weight="700">Español</text>
+<text x="362" y="25" fill="#66777B" font-family="Manrope, Arial, sans-serif" font-size="12" font-weight="700" text-anchor="end">Світла тема</text>
+</g>
+<g id="portal-light-open" transform="translate(426 329)">
+<rect x="0.5" y="0.5" width="369" height="294" rx="17" fill="#F5F7F7" stroke="#DDE5E5"/>
+<text x="16" y="25" fill="#66777B" font-family="Manrope, Arial, sans-serif" font-size="12" font-weight="700" text-anchor="start">Відкритий стан</text>
+<text x="16" y="69" fill="#122C32" font-family="Manrope, Arial, sans-serif" font-size="15" font-weight="800" text-anchor="start">Дашборд</text>
+<path d="M0 99h370" stroke="#DDE5E5"/>
+<rect x="86" y="42.5" width="43" height="43" rx="13" fill="#FFFFFF" stroke="#DDE5E5"/>
+<g transform="translate(99 55) scale(0.7083333333333334)" fill="none" stroke="#122C32" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9M10 21h4"/></g>
+<rect x="136.5" y="42.5" width="148" height="43" rx="13" fill="#EDF1FF" stroke="#1646FE"/>
+<g transform="translate(147 55) scale(0.75)" fill="none" stroke="#1646FE" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></g>
+<text x="172" y="69" fill="#122C32" font-family="Manrope, Arial, sans-serif" font-size="14" font-weight="700" text-anchor="start">Deutsch</text>
+<g transform="translate(259 57) scale(0.5833333333333334)" fill="none" stroke="#66777B" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m6 15 6-6 6 6"/></g>
+<rect x="293.5" y="42.5" width="43" height="43" rx="13" fill="#FFFFFF" stroke="#DDE5E5"/>
+<g transform="translate(306 55) scale(0.75)" fill="none" stroke="#122C32" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M21 13a9 9 0 1 1-10-10 8 8 0 0 0 10 10Z"/></g>
+<rect x="95" y="97" width="190" height="188" rx="15" fill="#071B34" opacity="0.13"/>
+<rect x="95.5" y="94.5" width="189" height="187" rx="15" fill="#FFFFFF" stroke="#DDE5E5"/>
+<rect x="109.5" y="109.5" width="31" height="24" rx="7" fill="#FFFFFF" stroke="#DDE5E5"/>
+<text x="125" y="126.5" fill="#66777B" font-family="Manrope, Arial, sans-serif" font-size="12" font-weight="800" text-anchor="middle">UA</text>
+<text x="150" y="127" fill="#122C32" font-family="Manrope, Arial, sans-serif" font-size="14" font-weight="700">Українська</text>
+<rect x="109.5" y="153.5" width="31" height="24" rx="7" fill="#FFFFFF" stroke="#DDE5E5"/>
+<text x="125" y="170.5" fill="#66777B" font-family="Manrope, Arial, sans-serif" font-size="12" font-weight="800" text-anchor="middle">EN</text>
+<text x="150" y="171" fill="#122C32" font-family="Manrope, Arial, sans-serif" font-size="14" font-weight="700">English</text>
+<rect x="101" y="188" width="178" height="44" rx="10" fill="#EDF1FF"/>
+<rect x="109.5" y="197.5" width="31" height="24" rx="7" fill="#FFFFFF" stroke="#DDE5E5"/>
+<text x="125" y="214.5" fill="#1646FE" font-family="Manrope, Arial, sans-serif" font-size="12" font-weight="800" text-anchor="middle">DE</text>
+<text x="150" y="215" fill="#122C32" font-family="Manrope, Arial, sans-serif" font-size="14" font-weight="700">Deutsch</text>
+<g transform="translate(254 201) scale(0.7083333333)" fill="none" stroke="#1646FE" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 4 4L19 6"/></g>
+<rect x="109.5" y="241.5" width="31" height="24" rx="7" fill="#FFFFFF" stroke="#DDE5E5"/>
+<text x="125" y="258.5" fill="#66777B" font-family="Manrope, Arial, sans-serif" font-size="12" font-weight="800" text-anchor="middle">ES</text>
+<text x="150" y="259" fill="#122C32" font-family="Manrope, Arial, sans-serif" font-size="14" font-weight="700">Español</text>
+<text x="362" y="25" fill="#66777B" font-family="Manrope, Arial, sans-serif" font-size="12" font-weight="700" text-anchor="end">Світла тема</text>
+</g>
+<g id="login-dark-closed" transform="translate(28 646)">
+<rect x="0.5" y="0.5" width="369" height="198" rx="17" fill="#202829" stroke="#435051"/>
+<text x="16" y="25" fill="#ACBDBD" font-family="Manrope, Arial, sans-serif" font-size="12" font-weight="700" text-anchor="start">Закритий стан</text>
+<text x="16" y="69" fill="#F1F7F5" font-family="Manrope, Arial, sans-serif" font-size="15" font-weight="800" text-anchor="start">RobocodeXR</text>
+<path d="M0 99h370" stroke="#435051"/>
+<rect x="136.5" y="42.5" width="148" height="43" rx="13" fill="#293335" stroke="#435051"/>
+<g transform="translate(147 55) scale(0.75)" fill="none" stroke="#AABAFF" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></g>
+<text x="172" y="69" fill="#F1F7F5" font-family="Manrope, Arial, sans-serif" font-size="14" font-weight="700" text-anchor="start">Español</text>
+<g transform="translate(259 57) scale(0.5833333333333334)" fill="none" stroke="#ACBDBD" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></g>
+<rect x="293.5" y="42.5" width="43" height="43" rx="13" fill="#293335" stroke="#435051"/>
+<g transform="translate(306 55) scale(0.75)" fill="none" stroke="#F1F7F5" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19m0-14-1.5 1.5m-11 11L5 19"/></g>
+<text x="362" y="25" fill="#ACBDBD" font-family="Manrope, Arial, sans-serif" font-size="12" font-weight="700" text-anchor="end">Темна тема</text>
+</g>
+<g id="portal-dark-closed" transform="translate(426 646)">
+<rect x="0.5" y="0.5" width="369" height="198" rx="17" fill="#202829" stroke="#435051"/>
+<text x="16" y="25" fill="#ACBDBD" font-family="Manrope, Arial, sans-serif" font-size="12" font-weight="700" text-anchor="start">Закритий стан</text>
+<text x="16" y="69" fill="#F1F7F5" font-family="Manrope, Arial, sans-serif" font-size="15" font-weight="800" text-anchor="start">Дашборд</text>
+<path d="M0 99h370" stroke="#435051"/>
+<rect x="86" y="42.5" width="43" height="43" rx="13" fill="#293335" stroke="#435051"/>
+<g transform="translate(99 55) scale(0.7083333333333334)" fill="none" stroke="#F1F7F5" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9M10 21h4"/></g>
+<rect x="136.5" y="42.5" width="148" height="43" rx="13" fill="#293335" stroke="#435051"/>
+<g transform="translate(147 55) scale(0.75)" fill="none" stroke="#AABAFF" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></g>
+<text x="172" y="69" fill="#F1F7F5" font-family="Manrope, Arial, sans-serif" font-size="14" font-weight="700" text-anchor="start">Español</text>
+<g transform="translate(259 57) scale(0.5833333333333334)" fill="none" stroke="#ACBDBD" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></g>
+<rect x="293.5" y="42.5" width="43" height="43" rx="13" fill="#293335" stroke="#435051"/>
+<g transform="translate(306 55) scale(0.75)" fill="none" stroke="#F1F7F5" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19m0-14-1.5 1.5m-11 11L5 19"/></g>
+<text x="362" y="25" fill="#ACBDBD" font-family="Manrope, Arial, sans-serif" font-size="12" font-weight="700" text-anchor="end">Темна тема</text>
+</g>
+<g id="login-dark-open" transform="translate(28 855)">
+<rect x="0.5" y="0.5" width="369" height="294" rx="17" fill="#202829" stroke="#435051"/>
+<text x="16" y="25" fill="#ACBDBD" font-family="Manrope, Arial, sans-serif" font-size="12" font-weight="700" text-anchor="start">Відкритий стан</text>
+<text x="16" y="69" fill="#F1F7F5" font-family="Manrope, Arial, sans-serif" font-size="15" font-weight="800" text-anchor="start">RobocodeXR</text>
+<path d="M0 99h370" stroke="#435051"/>
+<rect x="136.5" y="42.5" width="148" height="43" rx="13" fill="#25366B" stroke="#AABAFF"/>
+<g transform="translate(147 55) scale(0.75)" fill="none" stroke="#AABAFF" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></g>
+<text x="172" y="69" fill="#F1F7F5" font-family="Manrope, Arial, sans-serif" font-size="14" font-weight="700" text-anchor="start">Español</text>
+<g transform="translate(259 57) scale(0.5833333333333334)" fill="none" stroke="#ACBDBD" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m6 15 6-6 6 6"/></g>
+<rect x="293.5" y="42.5" width="43" height="43" rx="13" fill="#293335" stroke="#435051"/>
+<g transform="translate(306 55) scale(0.75)" fill="none" stroke="#F1F7F5" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19m0-14-1.5 1.5m-11 11L5 19"/></g>
+<rect x="95" y="97" width="190" height="188" rx="15" fill="#071B34" opacity="0.13"/>
+<rect x="95.5" y="94.5" width="189" height="187" rx="15" fill="#293335" stroke="#435051"/>
+<rect x="109.5" y="109.5" width="31" height="24" rx="7" fill="#293335" stroke="#435051"/>
+<text x="125" y="126.5" fill="#ACBDBD" font-family="Manrope, Arial, sans-serif" font-size="12" font-weight="800" text-anchor="middle">UA</text>
+<text x="150" y="127" fill="#F1F7F5" font-family="Manrope, Arial, sans-serif" font-size="14" font-weight="700">Українська</text>
+<rect x="109.5" y="153.5" width="31" height="24" rx="7" fill="#293335" stroke="#435051"/>
+<text x="125" y="170.5" fill="#ACBDBD" font-family="Manrope, Arial, sans-serif" font-size="12" font-weight="800" text-anchor="middle">EN</text>
+<text x="150" y="171" fill="#F1F7F5" font-family="Manrope, Arial, sans-serif" font-size="14" font-weight="700">English</text>
+<rect x="109.5" y="197.5" width="31" height="24" rx="7" fill="#293335" stroke="#435051"/>
+<text x="125" y="214.5" fill="#ACBDBD" font-family="Manrope, Arial, sans-serif" font-size="12" font-weight="800" text-anchor="middle">DE</text>
+<text x="150" y="215" fill="#F1F7F5" font-family="Manrope, Arial, sans-serif" font-size="14" font-weight="700">Deutsch</text>
+<rect x="101" y="232" width="178" height="44" rx="10" fill="#25366B"/>
+<rect x="109.5" y="241.5" width="31" height="24" rx="7" fill="#293335" stroke="#435051"/>
+<text x="125" y="258.5" fill="#AABAFF" font-family="Manrope, Arial, sans-serif" font-size="12" font-weight="800" text-anchor="middle">ES</text>
+<text x="150" y="259" fill="#F1F7F5" font-family="Manrope, Arial, sans-serif" font-size="14" font-weight="700">Español</text>
+<g transform="translate(254 245) scale(0.7083333333)" fill="none" stroke="#AABAFF" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 4 4L19 6"/></g>
+<text x="362" y="25" fill="#ACBDBD" font-family="Manrope, Arial, sans-serif" font-size="12" font-weight="700" text-anchor="end">Темна тема</text>
+</g>
+<g id="portal-dark-open" transform="translate(426 855)">
+<rect x="0.5" y="0.5" width="369" height="294" rx="17" fill="#202829" stroke="#435051"/>
+<text x="16" y="25" fill="#ACBDBD" font-family="Manrope, Arial, sans-serif" font-size="12" font-weight="700" text-anchor="start">Відкритий стан</text>
+<text x="16" y="69" fill="#F1F7F5" font-family="Manrope, Arial, sans-serif" font-size="15" font-weight="800" text-anchor="start">Дашборд</text>
+<path d="M0 99h370" stroke="#435051"/>
+<rect x="86" y="42.5" width="43" height="43" rx="13" fill="#293335" stroke="#435051"/>
+<g transform="translate(99 55) scale(0.7083333333333334)" fill="none" stroke="#F1F7F5" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9M10 21h4"/></g>
+<rect x="136.5" y="42.5" width="148" height="43" rx="13" fill="#25366B" stroke="#AABAFF"/>
+<g transform="translate(147 55) scale(0.75)" fill="none" stroke="#AABAFF" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></g>
+<text x="172" y="69" fill="#F1F7F5" font-family="Manrope, Arial, sans-serif" font-size="14" font-weight="700" text-anchor="start">Español</text>
+<g transform="translate(259 57) scale(0.5833333333333334)" fill="none" stroke="#ACBDBD" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m6 15 6-6 6 6"/></g>
+<rect x="293.5" y="42.5" width="43" height="43" rx="13" fill="#293335" stroke="#435051"/>
+<g transform="translate(306 55) scale(0.75)" fill="none" stroke="#F1F7F5" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19m0-14-1.5 1.5m-11 11L5 19"/></g>
+<rect x="95" y="97" width="190" height="188" rx="15" fill="#071B34" opacity="0.13"/>
+<rect x="95.5" y="94.5" width="189" height="187" rx="15" fill="#293335" stroke="#435051"/>
+<rect x="109.5" y="109.5" width="31" height="24" rx="7" fill="#293335" stroke="#435051"/>
+<text x="125" y="126.5" fill="#ACBDBD" font-family="Manrope, Arial, sans-serif" font-size="12" font-weight="800" text-anchor="middle">UA</text>
+<text x="150" y="127" fill="#F1F7F5" font-family="Manrope, Arial, sans-serif" font-size="14" font-weight="700">Українська</text>
+<rect x="109.5" y="153.5" width="31" height="24" rx="7" fill="#293335" stroke="#435051"/>
+<text x="125" y="170.5" fill="#ACBDBD" font-family="Manrope, Arial, sans-serif" font-size="12" font-weight="800" text-anchor="middle">EN</text>
+<text x="150" y="171" fill="#F1F7F5" font-family="Manrope, Arial, sans-serif" font-size="14" font-weight="700">English</text>
+<rect x="109.5" y="197.5" width="31" height="24" rx="7" fill="#293335" stroke="#435051"/>
+<text x="125" y="214.5" fill="#ACBDBD" font-family="Manrope, Arial, sans-serif" font-size="12" font-weight="800" text-anchor="middle">DE</text>
+<text x="150" y="215" fill="#F1F7F5" font-family="Manrope, Arial, sans-serif" font-size="14" font-weight="700">Deutsch</text>
+<rect x="101" y="232" width="178" height="44" rx="10" fill="#25366B"/>
+<rect x="109.5" y="241.5" width="31" height="24" rx="7" fill="#293335" stroke="#435051"/>
+<text x="125" y="258.5" fill="#AABAFF" font-family="Manrope, Arial, sans-serif" font-size="12" font-weight="800" text-anchor="middle">ES</text>
+<text x="150" y="259" fill="#F1F7F5" font-family="Manrope, Arial, sans-serif" font-size="14" font-weight="700">Español</text>
+<g transform="translate(254 245) scale(0.7083333333)" fill="none" stroke="#AABAFF" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 4 4L19 6"/></g>
+<text x="362" y="25" fill="#ACBDBD" font-family="Manrope, Arial, sans-serif" font-size="12" font-weight="700" text-anchor="end">Темна тема</text>
+</g>
+</svg>

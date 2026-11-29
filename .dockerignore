@@ -1,0 +1,14 @@
+**
+!backend
+!backend/**
+!admin-prototype
+!admin-prototype/index.html
+!admin-prototype/src
+!admin-prototype/src/**
+**/__pycache__
+**/.DS_Store
+!teacher-portal
+!teacher-portal/dist
+!teacher-portal/dist/*.html
+!teacher-portal/dist/*.js
+!teacher-portal/dist/*.css

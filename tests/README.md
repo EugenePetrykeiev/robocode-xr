@@ -21,6 +21,12 @@ python -m unittest discover -s tests -p 'test_unit.py' -v
 npm --prefix teacher-portal run check
 ```
 
+Якщо на хості немає залежностей Python, unit-тести можна запустити в образі backend після `docker compose build backend`:
+
+```sh
+docker compose run --rm --no-deps -v "$PWD/tests:/app/tests:ro" backend python -m unittest discover -s tests -p test_unit.py -v
+```
+
 Для тестів стека потрібен Docker Compose. Скрипт створює окремий проєкт, тимчасові облікові дані, випадковий локальний порт і власний том PostgreSQL. Після запуску він видаляє свої контейнери й том.
 
 ```sh
@@ -40,4 +46,16 @@ bash tests/run-stack.sh browser --grep @visual --update-snapshots
 
 ## Поза поточним покриттям
 
-Резервування, використання та звільнення місць учнями, авторизація в грі й синхронізація прогресу потребують інтеграції з Unity. Перевірки розгортання за HTTPS, роботи інших браузерів і базові метрики навантаження поки не входять до цього набору.
+API-тест `test_class_import_quota_and_unity_concurrency` перевіряє квоту місць, імпорт класів, сесії Unity та конфлікт одночасного входу. Фактичний Unity-клієнт і його мережеву взаємодію цей набір не запускає. Перевірки розгортання за HTTPS, роботи інших браузерів і базові метрики навантаження поки не входять до цього набору.
+
+
+## Перевірка перед PR — 2026-11-29
+
+Вихідний коміт: `c082ce9`. Перевірено на macOS із Playwright 1.65.1 / Chromium Headless Shell 1255 та ізольованим Docker-стеком FastAPI + PostgreSQL 17.
+
+- Unit: 7/7, запуск у контейнері backend з установленими залежностями.
+- API, міграції, безпека, квоти й одночасний вхід Unity: 21/21 (`bash tests/run-stack.sh all`, API-частина).
+- Браузерні та візуальні: 29/29 (`bash tests/run-stack.sh browser`), еталонні PNG не змінювалися.
+- Синтаксис JS і локалізація UK/EN/DE/ES: `npm --prefix teacher-portal run check` — успішно.
+
+Перед першим запуском браузерів установлено Chromium командою з розділу «Запуск». Тимчасові тестові контейнери й томи видалено скриптом. Під час перевірки GitHub гілки `main` та `codex/teacher-portal-completed-tasks` уже вказували на `c082ce9`; PR додає цей звіт і уточнення інструкцій тестування.
